@@ -29,7 +29,7 @@ const KONTROL_TOKO = {
 	tokoFisik: {
 		buka: '09:00',
 		tutup: '17:00',
-		hariLibur: ['sabtu'],
+		hariLibur: ['minggu'],
 		tanggalLibur: ['2026-11-21']
 	},
 	
@@ -49,8 +49,8 @@ const KONTROL_TOKO = {
 	   ---------------------------------------------------------------------- */
 	layananOnline: {
 		buka: '10:00',
-		tutup: '15:00',
-		hariLibur: ['sabtu'],
+		tutup: '16:00',
+		hariLibur: ['minggu'],
 		tanggalLibur: ['2026-11-21']
 	},
 
@@ -112,7 +112,7 @@ const KontrolToko = (() => {
 	/* Nilai cadangan bila isi KONTROL_TOKO salah atau kosong */
 	const BAWAAN = {
 		tokoFisik: { buka: '09:00', tutup: '17:00' },
-		layananOnline: { buka: '10:00', tutup: '15:00' },
+		layananOnline: { buka: '10:00', tutup: '16:00' },
 		rekening: [
 			{ id: 'GoPay', nama: 'GoPay', atasNama: 'Berkat Elektronik', nomor: '089529305947' },
 			{ id: 'DANA', nama: 'DANA', atasNama: 'Berkat Elektronik', nomor: '089529305947' },
